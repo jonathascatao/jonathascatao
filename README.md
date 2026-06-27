@@ -1,16 +1,15 @@
-## Hi there 👋
+### Olá, sou Jonathas Catão 👋
 
-<!--
-**jonathascatao/jonathascatao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Director · Full-Stack Engineer**  
+Lidero equipe de 9 profissionais em desenvolvimento, infraestrutura e redes no setor público municipal. Arquiteto sistemas que servem 350+ usuários.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack principal:** Python · FastAPI · Vue.js · Node.js · TypeScript · SQL Server · Docker
+
+**Projetos em destaque:**
+- [**Portfolio**](https://jonathascatao.github.io/portfolio/) — Site pessoal com projetos, currículo e contato
+- [**Service Manager**](https://github.com/jonathascatao/service-manager) — Service desk municipal com SLA engine
+- [**Analytics System**](https://github.com/jonathascatao/analytics-system) — Pipeline ETL + dashboards em tempo real
+
+**Contato:** [LinkedIn](https://linkedin.com/in/jonathascatao) · [Email](mailto:jonathascatao@email.com)
